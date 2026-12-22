@@ -1,1 +1,18 @@
-[]
+[
+    {
+        "learner_id": "l01",
+        "target": 70
+    },
+    {
+        "learner_id": "l02",
+        "target": 240
+    },
+    {
+        "learner_id": "l03",
+        "target": 120
+    },
+    {
+        "learner_id": "L04",
+        "target": 240
+    }
+]

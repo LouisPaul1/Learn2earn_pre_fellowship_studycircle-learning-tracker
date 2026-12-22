@@ -1,1 +1,65 @@
-[]
+[
+    {
+        "learner_id": "l01",
+        "topic": "40",
+        "date": "2026-12-22",
+        "minutes": 45
+    },
+    {
+        "learner_id": "l01",
+        "topic": "AI Engineering",
+        "date": "2026-12-22",
+        "minutes": 40
+    },
+    {
+        "learner_id": "l02",
+        "topic": "backend and database management",
+        "date": "2026-12-22",
+        "minutes": 120
+    },
+    {
+        "learner_id": "l02",
+        "topic": "APIs and Web Deployment",
+        "date": "2026-12-22",
+        "minutes": 120
+    },
+    {
+        "learner_id": "l03",
+        "topic": "AI Engineering",
+        "date": "2026-12-21",
+        "minutes": 60
+    },
+    {
+        "learner_id": "l03",
+        "topic": "Database management and backend development",
+        "date": "2026-12-21",
+        "minutes": 40
+    },
+    {
+        "learner_id": "l03",
+        "topic": "APIs integration",
+        "date": "2026-12-21",
+        "minutes": 30
+    },
+    {
+        "learner_id": "L04",
+        "name": "Mitchell Louis",
+        "topic": "Ui/Ux",
+        "date": "2026-12-22",
+        "minutes": 120
+    },
+    {
+        "learner_id": "L04",
+        "name": "Mitchell Louis",
+        "topic": "Project Mamagement",
+        "date": "2026-12-22",
+        "minutes": 40
+    },
+    {
+        "learner_id": "L04",
+        "name": "Mitchell Louis",
+        "topic": "Frontend Development And Ui/Ux",
+        "date": "2026-12-21",
+        "minutes": 80
+    }
+]

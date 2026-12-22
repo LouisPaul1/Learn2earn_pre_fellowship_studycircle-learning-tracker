@@ -227,6 +227,7 @@ def record_session(learner_id, topic, date_text, minutes):
     # Create a session record.
     session = {
         "learner_id": learner_id,
+        "name": find_learner(learner_id)["name"] if find_learner(learner_id) else "",
         "topic": topic,
         "date": date_text,
         "minutes": minutes
@@ -373,15 +374,15 @@ def main():
 
         if choice == "1":
 
-            learner_id = input("Enter learner ID: ")
-            name = input("Enter learner name: ")
+            learner_id = input("Enter learner ID: ").strip().title()
+            name = input("Enter learner name: ").strip().title()
 
             result = add_learner(learner_id, name)
             print(result)
 
         elif choice == "2":
 
-            learner_id = input("Enter learner ID: ")
+            learner_id = input("Enter learner ID: ").strip().title()    
 
             try:
                 target = int(input("Enter learning target in minutes: "))
@@ -394,9 +395,9 @@ def main():
 
         elif choice == "3":
 
-            learner_id = input("Enter learner ID: ")
-            topic = input("Enter study topic: ")
-            date_text = input("Enter date (YYYY-MM-DD): ")
+            learner_id = input("Enter learner ID: ").strip().title()
+            topic = input("Enter study topic: ").strip().title()
+            date_text = input("Enter date (YYYY-MM-DD): ").strip()
 
             try:
                 minutes = int(input("Enter study minutes: "))
